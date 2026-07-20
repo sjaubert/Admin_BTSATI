@@ -13,7 +13,14 @@
       "Bash(git commit -m ' *)",
       "Bash(git push *)",
       "mcp__Claude_in_Chrome__read_page",
-      "Bash(pdftotext \"C:\\\\Users\\\\s.jaubert\\\\Downloads\\\\Pilotage-proactif-des-lignes-de-production-kanban-par-modelisation-DEVS-et-simulation-temps-reel.pdf\" -)"
+      "Bash(pdftotext \"C:\\\\Users\\\\s.jaubert\\\\Downloads\\\\Pilotage-proactif-des-lignes-de-production-kanban-par-modelisation-DEVS-et-simulation-temps-reel.pdf\" -)",
+      "Bash(gh repo *)",
+      "WebFetch(domain:github.com)",
+      "Bash(python -m py_compile cheatsheet_app.py)",
+      "Bash(python -c \"import streamlit, pandas, numpy; print\\('streamlit', streamlit.__version__\\)\")",
+      "Bash(timeout 16 streamlit run cheatsheet_app.py --server.headless true --server.port 8534)",
+      "Bash(rm -f st_log.txt)",
+      "Bash(python -c \"import re,pathlib; t=pathlib.Path\\('cheatsheet_app.py'\\).read_text\\(encoding='utf-8'\\); em=re.findall\\(r'[\\\\U0001F000-\\\\U0001FAFF☀-➿]', t\\); print\\('Emojis restants:', em if em else 'aucun'\\)\")"
     ]
   }
 }
